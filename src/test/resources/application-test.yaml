@@ -1,0 +1,17 @@
+# Test Configuration for Kafka Producer
+spring:
+  kafka:
+    bootstrap-servers: ${spring.embedded.kafka.brokers}
+
+app:
+  kafka:
+    topics:
+      default: my-topic
+      orders: order-topic
+
+# Logging - reduce noise in tests
+logging:
+  level:
+    org.apache.kafka: WARN
+    org.springframework.kafka: WARN
+    com.kafkaPrac.kafka: DEBUG

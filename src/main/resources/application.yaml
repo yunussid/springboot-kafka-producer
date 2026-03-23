@@ -1,0 +1,23 @@
+# Server Configuration
+server:
+  port: 9191
+
+# Kafka Configuration
+# NOTE: Serializer/Deserializer configs are in KafkaProducerConfig.java for better control
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+
+
+# Application Topics - Predefined and controlled
+app:
+  kafka:
+    topics:
+      default: my-topic
+      orders: order-topic
+
+# Logging
+logging:
+  level:
+    org.apache.kafka: INFO
+    org.springframework.kafka: INFO
